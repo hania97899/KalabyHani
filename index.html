@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KALA by HANI — considered dresses for everyday elegance.">
+<title>KALA by HANI | Dresses</title>
+<style>
+:root{--ink:#28251f;--muted:#777168;--cream:#f5f1eb;--sand:#e5ddd1;--taupe:#b8a895;--line:#e4dfd7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif}
+.announce{background:var(--ink);color:#fff;text-align:center;padding:10px;font-size:9px;letter-spacing:2.5px}
+header{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:5}
+.brand{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:8px}.brand strong{font:25px Georgia,serif;letter-spacing:4px}.brand span{font:10px Arial;letter-spacing:2px;color:var(--muted)}
+nav{display:flex;gap:30px}nav a,.bag-link{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.menu{display:none;border:0;background:none;font-size:22px}
+.hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;background:var(--cream)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:10% 12%}.eyebrow{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+h1,h2,.product-title,.statement{font-family:Georgia,serif;font-weight:400}
+h1{font-size:clamp(48px,6vw,78px);line-height:1.04;margin:22px 0 16px;letter-spacing:-1.5px}
+.hero-copy p,.story-copy p{font-size:13px;line-height:1.9;color:var(--muted);max-width:390px}
+.btn{display:inline-block;width:max-content;margin-top:20px;padding:15px 25px;background:var(--ink);color:#fff;text-decoration:none;border:1px solid var(--ink);font-size:9px;letter-spacing:2px;text-transform:uppercase;cursor:pointer}
+.hero-art{min-height:610px;background:linear-gradient(140deg,#d8cdbf,#b6a794 55%,#e6ded3);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:43%;height:78%;top:13%;background:linear-gradient(90deg,#b7a894,#e7dfd3 48%,#c2b5a4);clip-path:polygon(31% 0,69% 0,78% 17%,100% 100%,0 100%,22% 17%);filter:drop-shadow(15px 18px 18px #65594b55)}
+.hero-art:after{content:"K A L A";position:absolute;bottom:28px;right:28px;color:#fff;font:12px Georgia,serif;letter-spacing:4px}
+section{padding:82px 7%}.section-head{text-align:center;margin-bottom:40px}.section-head h2{font-size:42px;margin:12px 0}.section-head p{font-size:11px;color:var(--muted);letter-spacing:.5px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.product-photo{height:430px;display:flex;justify-content:center;align-items:center;overflow:hidden;position:relative;background:linear-gradient(145deg,#e9e3da,#c9bbaa)}
+.product-photo:before{content:"";height:78%;width:44%;background:linear-gradient(90deg,#c1b29f,#f0e8dd 48%,#b7a894);clip-path:polygon(30% 0,70% 0,83% 17%,100% 100%,0 100%,17% 17%);filter:drop-shadow(12px 12px 15px #65594b44)}
+.product:nth-child(2) .product-photo{background:linear-gradient(145deg,#e8e5df,#c4beb3)}.product:nth-child(2) .product-photo:before{background:linear-gradient(90deg,#8f897f,#d9d1c5 48%,#918a7e)}
+.product:nth-child(3) .product-photo{background:linear-gradient(145deg,#d9d1c7,#a99c8c)}.product:nth-child(3) .product-photo:before{background:linear-gradient(90deg,#393832,#777268 48%,#33322e)}
+.product-title{font-size:21px;margin:16px 0 6px}.product-note{font-size:11px;color:var(--muted)}
+.product button{margin-top:13px;padding:10px 14px;border:1px solid var(--ink);background:#fff;color:var(--ink);font-size:9px;letter-spacing:1.5px;cursor:pointer}
+.story{background:var(--cream);display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.story-art{height:390px;background:linear-gradient(135deg,#d9cebf,#a99b88);display:flex;align-items:center;justify-content:center;color:#fff;font:26px Georgia,serif;letter-spacing:7px}
+.story-copy h2{font-size:43px;margin:15px 0}
+.quote{text-align:center;padding:78px 8%}.quote blockquote{font:italic 30px Georgia,serif;max-width:680px;margin:0 auto 18px}.quote small{font-size:9px;letter-spacing:2px;color:var(--muted)}
+.news{background:#eeebe5;text-align:center}.news h2{font-size:40px;margin:12px}.news p{font-size:12px;color:var(--muted)}
+.news form{display:flex;max-width:420px;margin:25px auto 0}.news input{flex:1;min-width:0;padding:14px;border:1px solid var(--line);background:white}.news button{margin:0}
+footer{background:var(--ink);color:white;padding:42px 7%;text-align:center}.footer-brand{font:23px Georgia,serif;letter-spacing:4px}.footer-sub{font-size:9px;letter-spacing:2px;color:#c9c1b6;margin-top:10px}
+.floatbag{position:fixed;right:20px;bottom:20px;background:var(--ink);color:#fff;border:0;border-radius:30px;padding:13px 19px;cursor:pointer;box-shadow:0 4px 18px #0002}
+#notice{display:none;position:fixed;bottom:78px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 18px;font-size:11px;z-index:8;max-width:90%;text-align:center}
+@media(max-width:720px){header{height:68px}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;padding:22px;flex-direction:column;gap:20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.brand strong{font-size:21px}.brand span{font-size:9px}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 8%}.hero-art{min-height:390px}.products{grid-template-columns:1fr 1fr;gap:14px}.product-photo{height:280px}.story{grid-template-columns:1fr}.story-art{height:260px}section{padding:58px 5%}}
+@media(max-width:440px){.products{grid-template-columns:1fr}.product-photo{height:360px}.bag-link{font-size:9px}}
+</style>
+</head>
+<body>
+<div class="announce">A QUIETER KIND OF ELEGANCE · THE DRESS EDIT</div>
+<header>
+<button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<a class="brand" href="#"><strong>KALA</strong><span>BY HANI</span></a>
+<nav><a href="#collection">The dresses</a><a href="#about">Our philosophy</a><a href="#contact">Contact</a></nav>
+<a class="bag-link" href="#collection">Bag <span id="count">0</span></a>
+</header>
+<main>
+<div class="hero">
+<div class="hero-copy"><div class="eyebrow">KALA BY HANI · THE DRESS EDIT</div><h1>Quietly<br>beautiful.</h1><p>Thoughtful dresses, considered details and effortless silhouettes. A modest wardrobe designed to feel timeless, every day.</p><a class="btn" href="#collection">Explore the dresses</a></div>
+<div class="hero-art" role="img" aria-label="Abstract neutral-toned dress silhouette"></div>
+</div>
+<section id="collection">
+<div class="section-head"><div class="eyebrow">A STUDY IN SIMPLICITY</div><h2>The dress collection</h2><p>Three design directions to begin the KALA story.</p></div>
+<div class="products">
+<article class="product"><div class="product-photo" role="img" aria-label="Ivory dress concept"></div><div class="product-title">The Form Dress</div><div class="product-note">Soft structure · Ivory</div><button onclick="add('The Form Dress')">ENQUIRE ABOUT THIS DRESS</button></article>
+<article class="product"><div class="product-photo" role="img" aria-label="Taupe dress concept"></div><div class="product-title">The Ease Dress</div><div class="product-note">Everyday movement · Taupe</div><button onclick="add('The Ease Dress')">ENQUIRE ABOUT THIS DRESS</button></article>
+<article class="product"><div class="product-photo" role="img" aria-label="Charcoal dress concept"></div><div class="product-title">The Classic Dress</div><div class="product-note">A timeless silhouette · Charcoal</div><button onclick="add('The Classic Dress')">ENQUIRE ABOUT THIS DRESS</button></article>
+</div>
+</section>
+<section class="story" id="about"><div class="story-art">KALA BY HANI</div><div class="story-copy"><div class="eyebrow">OUR PHILOSOPHY</div><h2>Less, with intention.</h2><p>KALA by HANI is a developing modest-wear label inspired by simplicity, thoughtful design and the quiet confidence of a well-loved dress. We believe getting dressed can feel effortless, personal and beautiful.</p><p>Every detail begins with one idea: pieces to return to, season after season.</p></div></section>
+<div class="quote"><blockquote>“A considered wardrobe. A feeling that stays.”</blockquote><small>KALA BY HANI</small></div>
+<section class="news" id="contact"><div class="eyebrow">A NOTE FROM KALA</div><h2>Be first to discover.</h2><p>Get collection news and launch updates.</p><form onsubmit="event.preventDefault();show('Thank you for your interest. Email signup is a preview and is not connected yet.')"><input type="email" required placeholder="Your email address" aria-label="Your email address"><button class="btn">Join the list</button></form></section>
+</main>
+<footer><div class="footer-brand">KALA</div><div class="footer-sub">BY HANI · MODEST DRESSES</div><div class="footer-sub" style="margin-top:25px">© 2026 KALA BY HANI</div></footer>
+<button class="floatbag" onclick="show('This is a design preview. Product enquiries and checkout are not connected yet.')">Your bag · <span id="bag">0</span></button><div id="notice" role="status"></div>
+<script>
+let items=0;function show(t){let n=document.getElementById('notice');n.textContent=t;n.style.display='block';setTimeout(()=>n.style.display='none',3000)}
+function add(p){items++;document.getElementById('count').textContent=items;document.getElementById('bag').textContent=items;show(p+' added to your preview bag. This is not a live order.')}
+</script>
+</body></html>
